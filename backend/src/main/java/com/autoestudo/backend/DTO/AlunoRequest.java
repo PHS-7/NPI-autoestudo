@@ -11,6 +11,3 @@ public class AlunoRequest {
   @NotNull(message = "cursoId é obrigatório")
   public Long cursoId;
 }
- {
-    
-}
